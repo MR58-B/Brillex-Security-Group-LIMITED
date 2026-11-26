@@ -152,10 +152,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const productImages = Array.from(document.getElementById('product-card-images')?.content.querySelectorAll('img') || []);
     const products = [
         { name: 'IP Camera', detail: 'Weather-resistant 2MP surveillance camera for home and business.', price: 8500 },
-        { name: 'HD Recorder', detail: 'Reliable 8-channel recording and remote viewing support.', price: 24500 },
+        { name: 'HD Camera', detail: 'High-definition camera for clear video surveillance.', price: 12500 },
         { name: 'Digital Video Recorder(DVR)', detail: 'Fingerprint and card-based entry control terminal.', price: 18500 },
         { name: 'Network Video Recorder (NVR)', detail: 'Reliable 8-channel recording and remote viewing support.', price: 24500 },
-        { name: 'GPS Tracker', detail: 'Two-way video and visitor alerts for your entrance.', price: 12500 },
+        { name: 'GPS Tracker', detail: 'Our GPS tracking solutions provide real-time location monitoring, route tracking, and enhanced vehicle security.', price: 12500 },
         { name: 'Security Alarm System', detail: 'Outdoor motion-activated lighting for perimeter security.', price: 6500 },
 
         { name: 'Galvanised Electric Wire', detail: 'Durable and corrosion-resistant wiring for security installations.', price: 8500 },
